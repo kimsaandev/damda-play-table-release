@@ -8,7 +8,7 @@
 
 ➡ [**최신 버전 받기 (Releases)**](https://github.com/kimsaandev/damda-play-table-release/releases/latest)
 
-- `LightPlayTable_v1.1_win64.zip` 압축을 풀고 `빛놀이테이블.exe` 실행
+- `LightPlayTable_v1.2_win64.zip` 압축을 풀고 `빛놀이테이블.exe` 실행
 - 설치 불필요(Python·Godot 없이 실행), 인터넷 없이 동작
 - 처음 실행 때 Windows SmartScreen 경고가 뜨면 **추가 정보 → 실행**을 누르세요.
 - 자세한 사용법은 압축 안의 `사용법.txt`
@@ -38,15 +38,14 @@
 - 광고 없음 · 회원가입 없음 · 카메라 영상은 PC 밖으로 나가지 않습니다.
 - 그림은 모두 직접 그린 오리지널이며 다른 회사의 캐릭터·노래는 들어 있지 않습니다.
 - 사용한 오픈소스와 소리 출처는 압축 안의 `라이선스_및_출처.txt`를 보세요.
-- 소스 코드는 비공개 저장소에서 관리됩니다. 이 저장소는 배포(다운로드)용입니다.
+- 소스 코드는 [light-play-table](https://github.com/kimsaandev/light-play-table)에 공개되어 있습니다. 이 저장소는 배포(다운로드)용입니다.
 - 소식·업데이트: 인스타그램 [@gucciab00](https://www.instagram.com/gucciab00/) · 공식 사이트 [damda.live](https://damda.live)
 
 ## 이용 조건
 
-- 가정·개인의 **비상업적 용도로만 무료**로 쓸 수 있습니다.
-- **상업적 이용 금지**: 키즈카페·학원·유료 체험·행사 등 영업에 쓰거나, 판매·유료 서비스에 넣을 수 없습니다.
-- **무단 배포 금지**: 압축 파일·실행 파일을 다른 곳에 올리거나 다시 나눠 주지 마세요. 공유는 이 페이지 링크로 해 주세요.
-- 상업적 이용·제휴 문의: kimsaan.lab@gmail.com
-- 함께 들어 있는 오픈소스와 소리 파일은 각자의 라이선스를 따릅니다 (`라이선스_및_출처.txt`).
+- v1.2부터 [MIT 라이선스](https://github.com/kimsaandev/light-play-table/blob/main/LICENSE)입니다. 상업적으로 쓰거나, 고치거나, 다시 나눠 주셔도 됩니다.
+- 다시 나눠 줄 때는 저작권 표시와 라이선스 문구를 함께 남겨 주세요.
+- 함께 들어 있는 오픈소스와 동물 울음소리는 MIT가 아니라 각자의 라이선스를 따릅니다 (`라이선스_및_출처.txt`, `licenses` 폴더).
+- 문의: kimsaan.lab@gmail.com
 
-Copyright © 2026 담다 (damda.live). All rights reserved.
+Copyright © 2026 kimsaan · 담다 (damda.live)
